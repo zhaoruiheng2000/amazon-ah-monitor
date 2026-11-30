@@ -3,3 +3,10 @@
 
 # macOS 系统文件（不带斜杠，匹配任意层级的 .DS_Store）
 .DS_Store
+
+# Python 缓存与字节码
+__pycache__/
+*.py[cod]
+
+# Office 文档生成过程的临时引用目录
+06_compliance/02_calendar/.compliance_calendar.ref/
