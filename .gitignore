@@ -10,3 +10,7 @@ __pycache__/
 
 # Office 文档生成过程的临时引用目录
 06_compliance/02_calendar/.compliance_calendar.ref/
+
+# 本地安装的 Skill 工具链（不属于项目交付物）
+.agents/
+skills-lock.json
