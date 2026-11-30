@@ -1,0 +1,5 @@
+# SQLite 数据库（本地生成物，可用 02_sql/*.sql 由 CSV 复现，不入库）
+02_sql/health.db
+
+# macOS 系统文件（不带斜杠，匹配任意层级的 .DS_Store）
+.DS_Store
